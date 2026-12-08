@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.o
+*.obj
+*.exe
+/slau_project
+.DS_Store
